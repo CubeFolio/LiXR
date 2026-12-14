@@ -1,0 +1,15 @@
+{
+  "slug": "LiXR",
+  "name": "李潇然",
+  "englishName": "Xiaoran Li",
+  "wcaId": "2025LIXI04",
+  "ccsId": "8700000000000003413",
+  "ccaId": "10643",
+  "oneId": "7908",
+  "knownCcsCompetitionIds": [
+    "8710100000000000306",
+    "8710100000000000216"
+  ],
+  "curatedFile": null,
+  "output": "./public/results.json"
+}
