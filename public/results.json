@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-15T15:12:51.169Z",
+  "checkedAt": "2026-12-16T14:21:07.265Z",
   "profile": {
     "name": "李潇然",
     "englishName": "Xiaoran Li",
@@ -1684,7 +1684,7 @@
       "city": "北京市东城区地坛体育馆",
       "country": "CN",
       "date": "2025-12-31",
-      "event": "333",
+      "event": "3x3",
       "eventName": "三阶",
       "round": "第一轮",
       "format": "Mo3",
@@ -2007,7 +2007,7 @@
       "city": "湖北省武汉市蔡甸区融媒体中心（新福路8号）",
       "country": "CN",
       "date": "2025-08-23",
-      "event": "333",
+      "event": "3x3",
       "eventName": "三阶",
       "round": "第一轮",
       "format": "Mo3",
@@ -2587,18 +2587,5 @@
     ],
     "message": "已自动同步 5 场共 26 条 One魔方记录（中匈赛/SSL/地方与线上赛等）。"
   },
-  "notices": [
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000306 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000306/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
-    }
-  ]
+  "notices": []
 }
