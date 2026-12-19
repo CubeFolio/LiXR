@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-18T14:18:41.082Z",
+  "checkedAt": "2026-12-19T14:01:45.077Z",
   "profile": {
     "name": "李潇然",
     "englishName": "Xiaoran Li",
@@ -96,7 +96,6 @@
           "basis": "决赛"
         }
       ],
-      "singleMark": "CR",
       "averageMark": "CR",
       "official": "https://www.cubingsport.com/comps/grades?id=194"
     },
@@ -244,7 +243,6 @@
       "position": 28,
       "totalCompetitors": 50,
       "medals": [],
-      "singleMark": "MCR",
       "official": "https://www.cubingsport.com/comps/grades?id=194"
     },
     {
@@ -271,8 +269,6 @@
       "position": 5,
       "totalCompetitors": 12,
       "medals": [],
-      "singleMark": "CR",
-      "averageMark": "CR",
       "official": "https://www.cubingsport.com/comps/grades?id=194"
     },
     {
@@ -2331,8 +2327,8 @@
         "name": "2026CCA江西冬季魔方赛",
         "date": "2026-12-13",
         "endDate": "2026-12-13",
-        "compStatus": 3,
-        "finalized": false
+        "compStatus": 4,
+        "finalized": true
       },
       {
         "id": "124",
@@ -2484,7 +2480,7 @@
         }
       ]
     },
-    "message": "已归档 4 场共 33 条 CCA 记录（3 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
+    "message": "已归档 4 场共 33 条 CCA 记录（4 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
   },
   "onecube": {
     "status": "published",
