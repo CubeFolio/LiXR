@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-24T14:21:20.082Z",
+  "checkedAt": "2026-12-25T14:16:19.360Z",
   "profile": {
     "name": "李潇然",
     "englishName": "Xiaoran Li",
@@ -2583,5 +2583,14 @@
     ],
     "message": "已自动同步 5 场共 26 条 One魔方记录（中匈赛/SSL/地方与线上赛等）。"
   },
-  "notices": []
+  "notices": [
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
+    }
+  ]
 }
